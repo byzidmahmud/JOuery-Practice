@@ -1,0 +1,225 @@
+*{
+	margin: 0;
+	padding: 0;
+ /* box-sizing: border-box;*/
+}
+body {
+  background-color: #efe9dd;
+  font-family: PT Sans, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding-top: 109px;
+}
+/* Font links */
+@font-face{
+	src: url(../fonts/pt_sans/ptsans-bold.ttf);
+	font-family: ptsans-bold;
+}
+@font-face{
+	src: url(../fonts/pt_sans/ptsans-regular.ttf);
+	font-family: ptsans-regular;
+}
+/* header start */
+header{
+	background-color: #fcdb00;
+	padding: 20px 0;
+}
+.c_nav{}
+.logo{
+	font-size: 22px;
+	font-weight: 700;
+	color: #efe9dd;
+}
+.menu{}
+.menu ul li a{
+	font-size: 22px;
+	font-weight: 700;
+	color: #010101 !important;
+	padding: 0 10px !important;
+	text-align: center;
+	transition: 0.33s;
+}
+.menu ul li:last-child a{
+	padding-right: 15px !important;
+}
+.menu ul li a:hover{
+	background-color: #000000 !important;
+	color: #ffffff !important;
+	border-radius: 10px;
+}
+.btn-cus:hover{
+	border: 2px solid #386641;
+	background-color: #fcdb00 !important;
+	color: #000000 !important;
+	animation-name: mymove 2s;
+}
+/* header end */
+
+/*search engine start*/
+.search{
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	background: #e74c3c !important;
+}
+ .searchbar{ 
+  margin-bottom: auto;
+  margin-top: auto;
+  height: 60px;
+  background-color: #353b48 !important;
+  border-radius: 30px;
+  padding: 10px;
+ }
+ .search_input{
+ 	color: #ffffff;
+ 	border: 0;
+ 	outline: 0;
+ 	background: none;
+ 	width: 0;
+ 	caret-color: transparent;
+ 	line-height: 40px;
+ 	transition: width 0.4s linear;
+ }
+ .searchbar:hover > .search_input {
+ 	padding: 0 10px;
+ 	width: 450px;
+ 	caret-color: red !important;
+ 	transition: width 0.4s linear;
+ }
+ .searchbar:hover > .search_icon {
+ 	background: #ffffff;
+ 	color: #e74c3c;
+ }
+ .search_icon{
+ 	height: 40px;
+ 	width: 40px;
+ 	float: right;
+ 	display: flex;
+ 	justify-content: center;
+ 	align-items: center;
+ 	border-radius: 50%;
+ 	color: #ffffff;
+ 	text-decoration: none;
+ }
+
+/* search engine end*/
+.hero_section{
+  margin-bottom: 70px;
+}
+.st{
+	padding: 35px 25px;
+	font-size: 56px;
+	font-weight: 700;
+	color: #fcdb00;
+}
+.icon{
+	margin-top: 30px;
+	padding: 0 150px;
+	font-size: 50px;
+	font-weight: 700;
+	text-align: center;
+	text-transform: capitalize;
+}
+h1{
+	padding: 90px 51px 20px 0;
+  color: #000000;
+  font-size: 50px;
+  font-weight: 700;
+  color: #202c2d;
+  text-shadow:
+    0 1px #808d93,
+    -1px 0 #cdd2d5,
+    -1px 2px #808d93,
+    -2px 1px #cdd2d5,
+    -2px 3px #808d93,
+    -3px 2px #cdd2d5,
+    -3px 4px #808d93,
+    -4px 3px #cdd2d5,
+    -4px 5px #808d93,
+    -5px 4px #cdd2d5,
+    -5px 6px #808d93,
+    -6px 5px #cdd2d5,
+    -6px 7px #808d93,
+    -7px 6px #cdd2d5,
+    -7px 8px #808d93,
+    -8px 7px #cdd2d5;
+}
+.banner{
+	overflow: hidden;
+}
+.banner img{
+	width: 100%;
+}
+/* slider section start */
+h2{
+	padding: 10px;
+	color: #000000; 
+	font-size: 25px;
+	font-weight: 700;
+}
+/* counter up start */
+.counting{
+	margin-bottom: 50px;
+}
+.item{
+	transition: box-shadow .3s;
+	margin-top: 25px;
+	padding: 150px 50px;
+	border-radius: 10px;
+	border: 1px solid #ccc;
+  box-shadow: 4.0px 8.0px 8.0px rgba(0,0,0,0.38);
+}
+.item:hover{
+	box-shadow: 0 0 11px rgba(33,33,33,.2);
+}
+.listing {
+	padding: 25px !important;
+	align-items: center;
+	border-radius: 10px;
+	font-size: 35px;
+	font-weight: 700;
+	font-family: ptsans-bold;
+	transition: 0.5s ease-out;
+}
+.listing:hover{
+	background-color: #fcdb00 !important;
+	color: #21855D !important;
+}
+/* counter up end */
+/* old countdown start */
+
+
+/* old countdown end */
+/* word counter */
+.bottom{
+	margin-top: 35px;
+}
+/* form validation */ 
+.back{
+  border-radius: 22px;
+  background: #e0d7d7;
+  box-shadow:  35px 35px 71px #beb7b7,
+             -35px -35px 71px #fff7f7;
+}
+.form-label{
+	font-size: 20px;
+	font-weight: 700;
+}
+/* lightbox */
+h3{
+	font-size: 20px;
+	font-weight: 700;
+}
+.im{
+	box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.5);
+}
+.resize{
+	width: 480px; 
+	height: 270px;
+	/* box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px; */
+	transition: box-shadow 0.3s ease;
+}
+.resize:hover{
+	 box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.6);
+}

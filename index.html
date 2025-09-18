@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="title" content="Minimo">
+	<meta name="description" content="Minimo">
+	<meta name="keywords" content="blog, article, education">
+	<meta name="robots" content="index, follow">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="language" content="English">
+	<meta name="revisit-after" content="2 days">
+	<meta name="author" content="Byzid Mahmud">
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Jquery</title>
+	  <!--CDN font links here -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <!-- font awesome link -->
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+	<!--Css link start-->
+	
+  <link rel="stylesheet" href="vendor/owlcarousel/dist/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="vendor/owlcarousel/dist/assets/owl.theme.default.min.css">
+  <link rel="stylesheet" href="vendor/lightbox2/dist/css/lightbox.min.css">
+	<link rel="stylesheet" href="css/bootstrap.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/media.css">
+	<!--Css link end-->
+</head>
+<body>
+	<!-- header start -->
+  <header class="fixed-top mb-0">
+	  <div class="container">
+	  <!-- navbar start -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid p-0 ">
+      	<!-- logo start -->
+        <a class="navbar-brand d-flex align-items-center logo" href="index.html">JQuery Plugin</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#c_nav" aria-controls="c_nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- logo end -->
+      <div class="collapse navbar-collapse justify-content-end menu" id="c_nav">
+      <!-- menu start -->
+      <ul class="navbar-nav text-center mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Plugin link
+          </a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Counter</a></li>
+        <li><a class="dropdown-item" href="#">Animation</a></li>
+        <li><a class="dropdown-item" href="#">Filter</a></li>
+        <li><a class="dropdown-item" href="#">WOWjs</a></li>
+        <li><a class="dropdown-item" href="#">AOS</a></li>
+        <li><a class="dropdown-item" href="#">Slick slider</a></li>
+        <li><a class="dropdown-item" href="#">OWL Carousel</a></li>
+        <li><a class="dropdown-item" href="#">Swiper js</a></li>
+        <li><a class="dropdown-item" href="#">Lightbox</a></li>
+        <li><a class="dropdown-item" href="#">Form Validation</a></li>
+        <li><a class="dropdown-item" href="#">Preloader</a></li>
+        <li><a class="dropdown-item" href="#">Parallax</a></li>
+      </ul>
+        </li>
+      </ul>
+    </div>
+    <div class="button ms-3">
+      <a href="#" class="btn btn-success btn-cus" id="myButton">Get a quote</a>
+      <!-- menu end -->
+    </div>
+      </div>
+     </nav>
+     <!-- navbar end -->
+	  </div>
+  </header>
+  <!-- header end -->
+  <section class="hero_section mt-5">
+  	<div class="container text-left">
+      <div class="row">
+        <div class="col-lg-5 offset-lg-1 float-start"> 
+          <h1 class="text-center">Jquery Plugins and its <span class="st">Visualization </span> </h1>
+          <a href="#" type="text">
+            <i class="fa-solid fa-magnifying-glass fa-beat-fade icon align-items-center"></i>
+          </a>
+        </div>
+        <div class="col-lg-6 float-end">
+          <a href="#" class="banner">
+            <img src="images/banner.png" class="w-100" alt="e-school">
+          </a>
+         </div>
+      </div>
+  	</div>
+  </section>
+  <hr>
+  <!-- searchbar design start-->
+  <section class="search">
+    <div class="container h-100">
+      <div class="d-flex justify-content-center h-100">
+        <div class="searchbar">
+          <input class="search_input" type="text" name="" placeholder="Search...">
+          <a href="#" class="search_icon"><i class="fa-solid fa-magnifying-glass"></i> </a>
+        </div>
+      </div>
+    </div>
+  </section>
+   <!-- searchbar design end-->
+
+  <!-- counter-up 1 section start -->
+  <section class="counting1 pt-5 pb-5">
+  	<div class="container">
+       <span class="listing text-center bg-success text-white">1. Counter-up</span>
+      <div class="row">
+       
+        <div class="col-lg-4">
+          <div class="item text-center bg-warning text-white ">
+            <h2 class="text-white">Web Dev: Counting</h2>
+            <h3 class="counter">1,234,567.00</h3>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="item text-center bg-warning text-white ">
+            <h2 class="text-white">Web design: Counting</h2>
+            <h3 class="counter">4,567.00</h3>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="item text-center bg-warning text-white">
+            <h2 class="text-white">Wordpress: Counting</h2>
+            <h3 class="counter">34,567.00</h3>
+          </div>
+        </div>
+
+      </div>  		
+  	</div>
+  </section>
+  <!-- counter-up 1 section end -->
+  <hr>
+  <!-- Countdown oldstyle start -->
+    <section class="counting2 pt-5 pb-5">
+    <div class="container">
+       <span class="listing text-center bg-success text-white">2. Counter-up</span>
+      <div class="row">
+       
+        <div class="col-lg-4">
+          <div class="item text-center bg-dark text-white">
+            <h2 class="text-white">Web Dev</h2>
+            <h3 class="count">34,567.00</h3>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="item text-center bg-dark text-white ">
+            <h2 class="text-white">Web design</h2>
+            <h3 class="count">4,567.00</h3>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="item text-center bg-dark text-white">
+            <h2 class="text-white">Wordpress</h2>
+            <h3 class="count">567.00</h3>
+          </div>
+        </div>
+
+      </div>      
+    </div>
+  </section>
+  <!-- Countdown oldstyle end -->
+  <hr>
+  <!-- word counter start -->
+  <section class="word pt-5 pb-5">
+    <div class="container">
+      <span class="listing text-center bg-dark text-white mb-4">3. Word Counter</span>
+      <div class="row bottom">
+        <div class="col-lg-12">
+        <label class="form-label" for="username">Username</label>
+        <input type="text" class="form-control" id="username" maxlength="16" value="test" name="username" required autofocus>
+
+        <label class="form-label" for="feedback">Feedback</label>
+        <textarea class="form-control" id="feedback" name="feedback" maxlength="160" required autofocus></textarea>
+        <button class="btn btn-success" type="submit">Submit</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- word counter end -->
+  <hr>
+  <!-- form validation start-->
+  <section class="form pt-5 pb-5">
+    <div class="container back">
+      <h2 class="listing bg-success text-white text-center">Form design using Form Validation</h2>
+  <form class="row g-3 needs-validation" novalidate>
+  <div class="col-md-4">
+    <label for="form_style" class="form-label">First name</label>
+    <input type="text" class="form-control" id="form_style" value="Your first name" required>
+    <div class="valid-feedback">
+      Looks good!
+    </div>
+  </div>
+  <div class="col-md-4">
+    <label for="validationCustom02" class="form-label">Last name</label>
+    <input type="text" class="form-control" id="validationCustom02" value="Your last name" required>
+    <div class="valid-feedback">
+      Looks good!
+    </div>
+  </div>
+  <div class="col-md-4">
+    <label for="validationCustomUsername" class="form-label">Username</label>
+    <div class="input-group has-validation">
+      <span class="input-group-text" id="inputGroupPrepend">@</span>
+      <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" required>
+      <div class="invalid-feedback">
+        Please choose a username.
+      </div>
+    </div>
+  </div>
+  <div class="col-md-6">
+    <label for="validationCustom03" class="form-label">City</label>
+    <input type="text" class="form-control" id="validationCustom03" required>
+    <div class="invalid-feedback">
+      Please provide a valid city.
+    </div>
+  </div>
+  <div class="col-md-3">
+    <label for="validationCustom04" class="form-label">State</label>
+    <select class="form-select" id="validationCustom04" required>
+      <option selected disabled value="">Choose...</option>
+      <option>Argentina</option>
+      <option>Bangladesh</option>
+      <option>Canada</option>
+      <option>Denmark</option>
+      <option>England</option>
+    </select>
+    <div class="invalid-feedback">
+      Please select a valid state.
+    </div>
+  </div>
+  <div class="col-md-3">
+    <label for="validationCustom05" class="form-label">Zip</label>
+    <input type="text" class="form-control" id="validationCustom05" required>
+    <div class="invalid-feedback">
+      Please provide a valid zip.
+    </div>
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
+      <label class="form-check-label" for="invalidCheck">
+        Agree to terms and conditions
+      </label>
+      <div class="invalid-feedback">
+        You must agree before submitting.
+      </div>
+    </div>
+  </div>
+  <div class="col-12">
+    <button class="btn btn-success" type="submit">Submit form</button>
+  </div>
+</form>
+</div>
+</section>
+<!-- form validation end-->
+<hr>
+<!-- filter: mixitup start -->
+ <section class="mixit pt-5 pb-5">
+   <div class="container">
+    <h2 class="listing btn btn-success text-center">Filter : Mix it up </h2>
+      <div class="row mt-3">
+        <div class="col-lg-12">
+          <div class="text-center">
+            <a href="#" data-filter="all"  class="btn btn-primary">All</a>
+            <a href="#" data-filter=".web"  class="btn btn-secondary">Web Design</a>
+            <a href="#" data-filter=".dev"  class="btn btn-warning">Web Development</a>
+            <a href="#" data-filter=".wp"  class="btn btn-danger">Wordpress</a>
+
+            <a class="btn btn-dark" data-sort="order:asc">ASC</a>
+            <a class="btn btn-dark" data-sort="order:descending">DSC</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-3" id="hello">
+
+        <div class="col-lg-3 mix web mb-2" data-order="1">
+          <div class="d_img">
+            <img src="images/file.jpg" class="img-fluid" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix web mb-2" data-order="2">
+          <div class="d_img">
+            <img src="images/c1.jpg" class="img-fluid" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix dev mb-2" data-order="3">
+          <div class="d_img">
+            <img src="images/f2.jpg" class="w-100" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix dev mb-2" data-order="4">
+          <div class="d_img">
+            <img src="images/c3.jpg" class="w-100" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix wp mb-2" data-order="5">
+          <div class="d_img">
+            <img src="images/c2.jpg" class="w-100" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix wp mb-2" data-order="6">
+          <div class="d_img">
+            <img src="images/test.jpg" class="w-100" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix wp mb-2" data-order="7">
+          <div class="d_img">
+            <img src="images/flowerdark.png" class="w-100" alt="file">
+          </div>
+        </div>
+        <div class="col-lg-3 mix wp mb-2" data-order="8">
+          <div class="d_img">
+            <img src="images/fancy.png" class="w-100" alt="file">
+          </div>
+        </div>        
+      </div>
+   </div>
+ </section>
+<!-- filter: mixitup end -->
+<hr>
+<!-- lightbox effect start -->
+ <section class="light pt-5 pb-5">
+   <div class="container">
+    <h2 class="listing btn btn-success text-center">Lightbox Effect </h2>
+     <div class="row">  
+       <h3>Single image gallery</h3>
+       <div class="col-lg-6 pb-5">
+         <div class="i_img">
+           <a href="images/hill.jpg" class="w-100 im" data-lightbox="i_img" data-title="My Caption">
+             <img src="images/hill1.jpg" class="img-fluid" alt="custome">
+           </a>
+         </div>
+       </div>
+        
+         <h3>Photo gallery</h3>
+         <div class="row pt-5 pb-4">
+          <div class="col-lg-6 pb-2">
+            <div class="i_img">
+              <a href="images/pexels.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/rsz_pexels.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+     
+          <div class="col-lg-6 pb-4">
+            <div class="i_img">
+              <a href="images/waterfall.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/rsz_waterfall.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+      
+          <div class="col-lg-6 pb-4">
+            <div class="i_img">
+              <a href="images/pexels1.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/pexels2.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+       
+          <div class="col-lg-6 pb-4">
+            <div class="i_img">
+              <a href="images/panch.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/rsz_1panch.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 pb-4">
+            <div class="i_img">
+              <a href="images/pexels.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/rsz_pexels.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 pb-4">
+            <div class="i_img">
+              <a href="images/waterfall.jpg" class="w-100 im" data-lightbox="scenary" data-title="My Caption">
+                <img src="images/rsz_waterfall.jpg" class="img-fluid resize" alt="custome">
+              </a>
+            </div>
+          </div>
+        </div>
+
+     </div>
+   </div>
+ </section>
+<!-- lightbox effect end -->
+  <!-- slider start -->
+  <section class="bg-secondary pt-5 pb-5">
+    <div class="container">
+      <h2 class="listing btn btn-success text-center">Owl Carousel</h2>
+      <div class="row">
+        <div class="col-lg-12">
+          
+          <div class="owl-carousel">
+            <div>
+              <img src="images/coder.jpg" class="w-100" alt="web developer">
+            </div> 
+           
+            <div>
+              <img src="images/flowers.jpg" class="w-100" alt="web developer">
+            </div> 
+          </div>
+        </div>
+      </div>
+   </div>
+ </section> 
+  <!-- slider end -->
+  <!--js links start-->
+  <script src="js/jquery.min.js"></script>
+
+  <script src="vendor/owlcarousel/dist/owl.carousel.min.js"></script>
+  <script src="vendor/lightbox2/dist/js/lightbox.min.js"></script>
+  <script src="vendor/mixitup/js/mixitup.min.js"></script>
+  <script src="vendor/wordcounter/maxlength.js"></script>
+  <script src="vendor/number/js/jquery.numberAnimate.js"></script>
+  <script type="text/javascript" src="vendor/counter_up/waypoints.min.js"></script>
+  <script src="vendor/counter_up/jquery.counterup.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+  <!--js links end-->
+</body>
+</html>
